@@ -27,6 +27,10 @@ header{padding:clamp(24px,4vw,40px) max(4vw,16px) 22px;display:flex;flex-directi
 .mark img{height:.86em;width:auto;display:block}
 .sub{margin:0;font-size:clamp(15px,1.8vw,22px);letter-spacing:.2em;color:#b39a80;text-align:center}
 .sub b{color:var(--ember);font-weight:800}
+.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:8px max(4vw,16px) 20px}
+.quick a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:4px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid var(--ember)}
+.quick .order{background:var(--ember);color:#191816}.quick .menu{border-color:#6a645b;color:var(--ink)}
+.quick a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 main{padding:8px max(4vw,16px) 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;max-width:1440px;margin:0 auto}
 .door{display:flex;flex-direction:column;border-radius:6px;overflow:hidden;text-decoration:none;transition:transform .25s ease, box-shadow .25s ease}
 .door:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.4)}
@@ -46,7 +50,7 @@ main{padding:8px max(4vw,16px) 36px;display:grid;grid-template-columns:repeat(au
 .tag p span{color:var(--ember)}
 footer{padding:26px max(4vw,16px) 36px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-size:14px;color:var(--mute)}
 footer a{color:var(--soft);padding:6px 0}
-@media(max-width:600px){header{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;padding:0;margin:0}main{padding-top:16px}.door .where{letter-spacing:.1em;font-size:18px}}
+@media(max-width:600px){header{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;padding:0;margin:0}main{padding-top:0}.quick{padding-top:16px;padding-bottom:16px}.quick a{flex:1 1 auto;padding-inline:14px}.door .where{letter-spacing:.1em;font-size:18px}}
 .ph{position:relative;display:block;overflow:hidden}.ph img{display:block}.banner{position:absolute;top:clamp(22px,3vw,34px);right:clamp(-74px,-6vw,-58px);width:clamp(230px,24vw,300px);transform:rotate(40deg);background:#e2742a;color:#191816;font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.12em;line-height:1;font-size:clamp(16px,1.7vw,22px);text-align:center;padding:.55em 0;border-top:2px solid #191816;border-bottom:2px solid #191816;box-shadow:0 6px 16px rgba(0,0,0,.35);pointer-events:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 </style>
@@ -57,6 +61,11 @@ footer a{color:var(--soft);padding:6px 0}
   <div class="rule" aria-hidden="true"><i></i><i></i></div>
   <h1 class="sub d"><span class="vh">The Haul, scratch kitchen in downtown Grants Pass, and Conner Fields Brewing · </span>Town &amp; Country · <b>Southern Oregon</b></h1>
 </header>
+
+<nav class="quick" aria-label="Order from The Haul">
+  <a class="order" href="https://cash.app/$thehaulor">Order pickup online</a>
+  <a class="menu" href="haul.html#menu">See the menu</a>
+</nav>
 
 <main>
   <a class="door town" href="haul.html" aria-label="The Haul, downtown Grants Pass. Go to The Haul">
